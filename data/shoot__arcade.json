@@ -1,6 +1,6 @@
 {
   "name": "Shoot * Arcade",
-  "id": "shoot_*_arcade",
+  "id": "shoot__arcade",
   "summary": "Homebrew game for PSP.",
   "author": "xpierrex, cladil, neuadine",
   "ai_used": false,
@@ -21,6 +21,6 @@
     "screenshots": [
       "https://archive.org/download/shoot-arcade-v-0.1.7z/SHOO01426_00000.jpg"
     ],
-    "icon": "icons/shoot_*_arcade.png"
+    "icon": "icons/shoot__arcade.png"
   }
 }

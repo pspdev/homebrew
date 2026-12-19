@@ -1,6 +1,6 @@
 {
   "name": "Marijuana \"The Truth\"",
-  "id": "marijuana_\"the_truth\"",
+  "id": "marijuana_the_truth",
   "summary": "Visual novel ported to PSP.",
   "author": "Mugenjohncel",
   "ai_used": false,
@@ -23,7 +23,7 @@
     "screenshots": [
       "https://archive.org/download/nanoreno2012-marijuana.7z/NANO02058_00000.jpg"
     ],
-    "icon": "icons/marijuana_\"the_truth\".png"
+    "icon": "icons/marijuana_the_truth.png"
   },
   "description": "Short visual novel for PSP about the history of marijuana, ported using the RenPSP engine."
 }

@@ -1,6 +1,6 @@
 {
   "name": "Do you like music?",
-  "id": "do_you_like_music?",
+  "id": "do_you_like_music",
   "summary": "Music game for PSP.",
   "author": "Dioni0396",
   "ai_used": false,
@@ -21,6 +21,6 @@
     "screenshots": [
       "https://archive.org/download/dylym.-7z/DYLY00399_00001.jpg"
     ],
-    "icon": "icons/do_you_like_music?.png"
+    "icon": "icons/do_you_like_music.png"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "Legacy -> xGrid",
-  "id": "legacy_->_xgrid",
+  "id": "legacy_-_xgrid",
   "summary": "Pac-Man-like game for PSP with several levels and difficulty that rises as you play.",
   "author": "Jordan Rehn (SG57)",
   "ai_used": false,
@@ -23,7 +23,7 @@
     "screenshots": [
       "https://archive.org/download/legacy-xgridv-1-cf.-7z/LEGA01152_00001.jpg"
     ],
-    "icon": "icons/legacy_->_xgrid.png"
+    "icon": "icons/legacy_-_xgrid.png"
   },
   "description": "Pac-Man-like game for PSP with several levels and difficulty that rises as you play."
 }

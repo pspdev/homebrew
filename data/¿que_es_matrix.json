@@ -1,6 +1,6 @@
 {
   "name": "\u00bfQue es Matrix?",
-  "id": "\u00bfque_es_matrix?",
+  "id": "\u00bfque_es_matrix",
   "summary": "Short, Matrix-themed homebrew app.",
   "author": "Akronimous",
   "ai_used": false,
@@ -21,6 +21,6 @@
     "screenshots": [
       "https://archive.org/download/qem.7z/pic_0002.png"
     ],
-    "icon": "icons/\u00bfque_es_matrix?.png"
+    "icon": "icons/\u00bfque_es_matrix.png"
   }
 }

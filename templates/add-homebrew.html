@@ -87,7 +87,7 @@
   <script>
     function generate() {
       let name = document.getElementById("name").value;
-      let id = name.replaceAll(":", "").replaceAll("?", "").replaceAll("!", "").replaceAll(" ", "_").toLowerCase();
+      let id = name.replace(/[<>:"|?*\\\/!]/g, "").replaceAll(" ", "_").toLowerCase();
       let description = document.getElementById("description").value;
       let website = document.getElementById("website").value;
       let license = document.getElementById("license").value;

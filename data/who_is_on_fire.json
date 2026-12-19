@@ -1,6 +1,6 @@
 {
   "name": "Who is on Fire?",
-  "id": "who_is_on_fire?",
+  "id": "who_is_on_fire",
   "summary": "Homebrew game for PSP.",
   "author": "Antoine Letouzey, Romuald Genevois, Yan2Yan",
   "ai_used": false,
@@ -23,7 +23,7 @@
     "screenshots": [
       "https://archive.org/download/wiof.7z/WIOF00437_00000.jpg"
     ],
-    "icon": "icons/who_is_on_fire?.png"
+    "icon": "icons/who_is_on_fire.png"
   },
   "source": "https://github.com/guyver2/wiof"
 }

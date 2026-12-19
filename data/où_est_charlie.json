@@ -1,6 +1,6 @@
 {
   "name": "O\u00f9 est Charlie?",
-  "id": "o\u00f9_est_charlie?",
+  "id": "o\u00f9_est_charlie",
   "summary": "Find the character in the picture.",
   "author": "MasterXP, Ptiloulou12",
   "ai_used": false,
@@ -21,7 +21,7 @@
     "screenshots": [
       "https://archive.org/download/ou-est-charlie.-7z/OU%20E01256_00000.png"
     ],
-    "icon": "icons/o\u00f9_est_charlie?.png"
+    "icon": "icons/o\u00f9_est_charlie.png"
   },
   "description": "Where's Waldo style find-the-character game for PSP."
 }

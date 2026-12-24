@@ -1,0 +1,35 @@
+{
+  "name": "OOT-PSP",
+  "id": "oot-psp",
+  "summary": "A port of The Legend of Zelda: Ocarina of Time for PSP",
+  "author": "z2442",
+  "ai_used": false,
+  "requires_additional_files": true,
+  "category": "game",
+  "releases": [
+    {
+      "tag": "1.0",
+      "url": "https://github.com/z2442/oot-PSP/releases/download/1.0/OOTPSP.zip",
+      "published_at": "2026-08-30",
+      "size": 2770272,
+      "sha256": "0436589873e4c04c1cac30426c4237f203ea7799babfd99b5ac935dd04669579",
+      "eboot_md5": "d86f53e172150db3aedcaf4544bd23e6"
+    }
+  ],
+  "tags": [
+    "Adventure",
+    "N64"
+  ],
+  "media": {
+    "screenshots": [
+      "screenshots/oot-psp.png"
+    ],
+    "icon": "icons/oot-psp.png"
+  },
+  "description": "A Native port of the N64 Zelda title to the PSP via the decomplication project.\n\nInstall Requirements:\n*NTSC 1.0 USA rom in Big Endian placed in the data folder. It must be named baserom.z64. The loader will then break down the game into asset file as this only happens the on the first boot.\n\nFeatures:\n*Full speed port of the NTSC 1.0 USA version of the game.\n*Custom home menu including control remapping, tv out on slim models 480P,480I,240P.\n\nSpecial thanks & Credits:\nOriginal SM64 Fast3d renderer: Mr.Neo240\nR&D Team: M-CID and the PSP community\nDaedalus Team: Wally, Re4thewin, Dreamer72\nDiscord Team: Mr. Iron, Acid_Snake, Krazynez\nN64 Decompilation Team",
+  "source": "https://github.com/z2442/oot-PSP/",
+  "license": "GPL-2.0-only",
+  "languages": [
+    "en"
+  ]
+}

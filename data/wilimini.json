@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v4.2",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v4.2/WiliMini-v4.2.zip",
+      "published_at": "2026-12-23",
+      "size": 14681360,
+      "sha256": "85c06a9e1f30e7288ae59e4b499245a76ac465f4e1f587afc40bceb4a19ac86c",
+      "eboot_md5": "f4faf42e53811bdd81aa995222d2a51e",
+      "changelog": "## What's Changed\n* Use AVC Mode 1 exclusively and fit three full 480p slots in 2 MiB by @xeonliu in https://github.com/wilimini/WiliMini/pull/75\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.1...v4.2"
+    },
+    {
       "tag": "v4.1",
       "url": "https://github.com/wilimini/WiliMini/releases/download/v4.1/WiliMini-v4.1.zip",
       "published_at": "2026-12-22",

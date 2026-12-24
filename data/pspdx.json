@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.5.3",
+      "url": "https://github.com/chriopter/pspdx-app/releases/download/v2.5.3/pspdx.zip",
+      "published_at": "2026-12-23",
+      "size": 1965197,
+      "sha256": "5a175381f16828b4c4fa45a4246ee1da89eb835dc696b97acf7d5b79f276df66",
+      "eboot_md5": "82b15a987d2eb12196903dd1c76d37fb",
+      "changelog": "PSPDX 2.5.3\n\n- \ud83d\udd04 Large catalogs load again after a restart, so new apps and updates show up\n- \ud83d\udd10 Current root certificates (Mozilla, December 2026)\n\nDownload `pspdx.zip`, extract it onto your Memory Stick, or update inside PSPDX.\n\n"
+    },
+    {
       "tag": "v2.5.2",
       "url": "https://github.com/chriopter/pspdx-app/releases/download/v2.5.2/pspdx.zip",
       "published_at": "2026-11-20",

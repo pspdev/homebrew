@@ -8,6 +8,24 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.9.0",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.9.0/pspdb-2.9.0.zip",
+      "published_at": "2026-12-23",
+      "size": 356315,
+      "sha256": "0864654a62128b1955a12ee387365be6d2b54cce74a161fba9206deb78132733",
+      "eboot_md5": "b8b31a257e5d02653816d808a946a59f",
+      "changelog": "New: a memory scanner. Find where a game keeps a value (health, money, ammo), change it, or turn it into a CWCheat code, from the PC:\n\n```\npspdb scan new 32 100        # every address holding 100 now\npspdb scan down 7            # keep those that went down by 7\npspdb poke 09A1B2C4 999      # write it\npspdb freeze 09A1B2C4 999    # keep writing it, until Ctrl+C\npspdb cheat 09A1B2C4 999     # the same as a CWCheat code\n```\n\nThe first scan reads the whole user memory: on a PSP-3000, 40 MB took 5 s over USB and 2 min 20 s over Wi-Fi. Values are whole numbers; floating point is not searched. See the README.\n\nChecked on a PSP-3000 (6.61, ARK 5.3.0) with a test program, over USB and Wi-Fi: scan, narrowing, poke; `pspdb test` pass and crash over USB. Not tried in a commercial game, and the CWCheat line has not been run in CWCheat itself.\n\nUpdate both the plugin and `pc/`: run `PSP/GAME/pspdb_setup/EBOOT.PBP` and press X (or copy `SEPLUGINS/pspdb/`), restart the PSP, take `pc/` from this release. Beta.\n"
+    },
+    {
+      "tag": "v2.8.1",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.8.1/pspdb-2.8.1.zip",
+      "published_at": "2026-12-23",
+      "size": 350619,
+      "sha256": "4d32f78ccf4116c2784b6e1bd06c2aca6b99ba9a9a8edf230cc3f018c3cada2d",
+      "eboot_md5": "da76a9fa9c54425af27ff92f2873fce5",
+      "changelog": "Fix: with PSPLink and `trace=1` a screenshot failed, because no kernel memory was left for it. pspdb now borrows about 80 KB of user memory for the moment of the shot.\n\nChecked on a PSP-3000 (6.61, ARK 5.3.0): three screenshots in PSPLink with `trace=1` (with the same code, before the version number was raised); the release build over Wi-Fi (ping, shot, `pspdb test`).\n\nAlso checked over the USB cable with 2.8.0, not repeated here: ping, file transfer, screenshot, buttons, `pspdb test`, PSPLink with `--port`.\n\nUpdate: run `PSP/GAME/pspdb_setup/EBOOT.PBP` and press X (or copy `SEPLUGINS/pspdb/`), restart the PSP, take `pc/` from this release. Beta.\n"
+    },
+    {
       "tag": "v2.8.0",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.8.0/pspdb-2.8.0.zip",
       "published_at": "2026-12-22",

@@ -8,6 +8,24 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v4.4",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v4.4/WiliMini-v4.4.zip",
+      "published_at": "2026-12-25",
+      "size": 14693527,
+      "sha256": "f20674f574c34845405757da67d08f1fa9d4468a56f6df410bca8b99311f5369",
+      "eboot_md5": "4167cd1fe904efffacaf58e8039c8070",
+      "changelog": "## What's Changed\n* feat(client): add video like and coin actions in VideoActions menu by @xeonliu in https://github.com/wilimini/WiliMini/pull/80\n* net(player): 128 KiB SO_RCVBUF, 64 KiB curl buffer, and 0x28 cooperative round-robin by @xeonliu in https://github.com/wilimini/WiliMini/pull/81\n* net: pre-buffer 512 KiB video range rings and cache cacert.pem in RAM on PSP-2000+ by @xeonliu in https://github.com/wilimini/WiliMini/pull/79\n* chore(client): remove unplayable 720p quality option and cap playback at 480p by @xeonliu in https://github.com/wilimini/WiliMini/pull/82\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.3...v4.4"
+    },
+    {
+      "tag": "v4.3",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v4.3/WiliMini-v4.3.zip",
+      "published_at": "2026-12-24",
+      "size": 14689057,
+      "sha256": "8c48e516b8fb2f5a4cd5af8a3e3cf244554685414df9e1b173b82911c74e44cb",
+      "eboot_md5": "09af9ad2abe8c47d723a422b97006642",
+      "changelog": "## What's Changed\r\n* feat(decoder): 4 MiB EDRAM Mode 5 (6 compact 480p slots) and EDRAM-resident reference write-through by @xeonliu in https://github.com/wilimini/WiliMini/pull/76\r\n* net: blocking sceNetInetPoll fast path for select() and network thread priority ordering by @xeonliu in https://github.com/wilimini/WiliMini/pull/78\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.2...v4.3\r\n\r\n## What's Changed\r\n* feat(decoder): 4 MiB EDRAM Mode 5 (6 compact 480p slots) and EDRAM-resident reference write-through by @xeonliu in https://github.com/wilimini/WiliMini/pull/76\r\n* net: blocking sceNetInetPoll fast path for select() and network thread priority ordering by @xeonliu in https://github.com/wilimini/WiliMini/pull/78\r\n\r\n\r\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.2...v4.3"
+    },
+    {
       "tag": "v4.2",
       "url": "https://github.com/wilimini/WiliMini/releases/download/v4.2/WiliMini-v4.2.zip",
       "published_at": "2026-12-23",

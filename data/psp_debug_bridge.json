@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.10.0",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.10.0/pspdb-2.10.0.zip",
+      "published_at": "2026-12-24",
+      "size": 411235,
+      "sha256": "91d8e39805fa367fc39603eeeda1ddd3b3ac23cd6e1f6e3644abd76baea9fcb4",
+      "eboot_md5": "cd247de1c249af7f33c80f31ca561f05",
+      "changelog": "New: save backups with history, a plugin manager that can undo a bad change, a profiler, and button recording.\n\n```\npspdb saves                     # the saves on the PSP; `pspdb saves backup` copies them to the PC, every version kept\npspdb saves restore NAME last   # put a version back (the save as it is now is copied first)\npspdb plugins install FILE.prx game   # add a plugin for games (or vsh, ...); also remove, history, rollback, confirm\npspdb profile 10                # the hottest functions of the running program\npspdb record jump.txt 10        # record the buttons for 10 s\npspdb replay jump.txt           # play them back on the PSP\n```\n\n- **Saves:** only changed files are sent, and an interrupted copy or restore never counts as a whole one.\n- **Plugins:** if the XMB does not come up after a change made with `pspdb plugins`, the next boot puts the old list back and starts no plugins below pspdb. It cannot catch everything: read that part of the README before you rely on it.\n- **Profiler:** a flat profile, plus a file for speedscope. `--elf` gives functions and lines.\n- **Memory scanner:** the plugin now holds `freeze` itself, so the PC stays free (`freeze off` ends it). Also new: `float` values, `scan undo`, `cheat --db`. A scan file made by 2.9.0 has to be started again.\n- **Buttons:** plugins that wait for their key through the controller driver now see buttons sent from the PC (`pspdb --ms 100 press home+r` opens TempAR).\n- **Fix:** with the XMB's own \"USB Connection\" the plugin kept writing to the Memory Stick while the PC had it as a drive, which can damage the card's file system. It now stops until the card is back.\n\n**Checked on a PSP-3000** (6.61, ARK) over Wi-Fi: saves copied, compared and restored, also with the link cut on the way (one test save); plugins installed, removed and rolled back, with a failed boot simulated; the profiler in the XMB, a test program and Patapon 2; the scanner in Patapon 2; record and replay in the XMB and Patapon 2; the USB Connection fix.\n\n**Not tried on a PSP:** a plugin that really hangs the boot, putting back ARK's settings folder, the USB Connection fix with `usb=1`, and other PSP models (PSP Go's internal memory too).\n\nUpdate both the plugin and `pc/`: run `PSP/GAME/pspdb_setup/EBOOT.PBP` and press X (or copy the files of `SEPLUGINS/pspdb/`, keeping your own `pspdb.ini`), restart the PSP, take `pc/` from this release. Beta.\n"
+    },
+    {
       "tag": "v2.9.0",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.9.0/pspdb-2.9.0.zip",
       "published_at": "2026-12-23",

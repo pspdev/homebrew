@@ -8,6 +8,24 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.11.1",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.11.1/pspdb-2.11.1.zip",
+      "published_at": "2026-12-25",
+      "size": 425228,
+      "sha256": "bcc1fc9041dc7589045c3db2cff519f5fd466826416d4d1478d92d901323bec2",
+      "eboot_md5": "ee806d36c12e88532b55c521843c78f5",
+      "changelog": "A long read over Wi-Fi in a game no longer drops the connection.\n\n- **Fix:** in a game, the memory search (`pspdb scan`, and Search in the Android app) or a big `peek` could end with the connection closed: the game's small network pool ran out and the plugin gave up. It now waits for room and goes on.\n\n**Checked on a PSP-3000** (6.61, ARK) over Wi-Fi: in Patapon 2 the search over 24 MB passed every time (it failed twice in four tries before); in the XMB it passed 5 times in a row after one earlier run timed out, cause not found.\n\n**Not tried:** other games, the USB link with this build, the search from the Android app with this build.\n\nUpdate both the plugin and `pc/`: run `PSP/GAME/pspdb_setup/EBOOT.PBP` and press X (or copy the files of `SEPLUGINS/pspdb/`, keeping your own `pspdb.ini`), restart the PSP, take `pc/` from this release. Beta.\n"
+    },
+    {
+      "tag": "v2.11.0",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.11.0/pspdb-2.11.0.zip",
+      "published_at": "2026-12-25",
+      "size": 422960,
+      "sha256": "fe14560bf07db3184bd8c32ca8de9b6b23182c4f5bbc3b49973110f3839fd8de",
+      "eboot_md5": "3ae20e7bc69b650c4416595704f484a4",
+      "changelog": "The XMB's RSS Channel loads with the plugin on; a faster `view`, screen recording, and several saved Wi-Fi networks.\n\n- **Fix:** with the plugin on, the XMB's RSS Channel kept loading for ever. Opening it now turns the plugin's network off until the XMB restarts (leave a game, or reboot); `pspdb` does not answer over Wi-Fi in between, USB stays.\n- **Faster `pspdb view`:** only the parts of the screen that changed are sent. Half size on a PSP-3000, before and after: XMB over Wi-Fi 8.4 to 12 frames a second, over USB 20 to 30; Patapon 2 over Wi-Fi 2.8 to 13, over USB 3.5 to 20.\n- **Video:** `pspdb video FILE [SECONDS] [full]` records the screen through ffmpeg; in `view`, F9 does the same. No sound.\n- **Several networks:** up to 4 `ssid=` lines in `pspdb.ini`, tried in order.\n- When a game leaves no room for a whole frame, screenshots are read in bigger bands.\n\n**Checked on a PSP-3000** (6.61, ARK): the RSS Channel opens and lists a feed's episodes; the web browser leaves the plugin online.\n\n**Not tried on a PSP:** playing an RSS episode, the USB link after the RSS Channel was opened, Network Settings again on this build, switching between two saved networks, a phone's hotspot, other PSP models.\n\nUpdate both the plugin and `pc/`: run `PSP/GAME/pspdb_setup/EBOOT.PBP` and press X (or copy the files of `SEPLUGINS/pspdb/`, keeping your own `pspdb.ini`), restart the PSP, take `pc/` from this release. Beta.\n"
+    },
+    {
       "tag": "v2.10.0",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.10.0/pspdb-2.10.0.zip",
       "published_at": "2026-12-24",

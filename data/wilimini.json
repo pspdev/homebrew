@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v4.5",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v4.5/WiliMini-v4.5.zip",
+      "published_at": "2026-12-27",
+      "size": 14719134,
+      "sha256": "fbcbe7dd7990f867cf0f616fb424046b1c99e14d591d99043df511cec759c9df",
+      "eboot_md5": "6da4c6ad1d25b89c7c0664d55eba51fa",
+      "changelog": "## What's Changed\n* feat(ui): Apple Music widescreen layout, SDF solid glyphs, and spring motion by @xeonliu in https://github.com/wilimini/WiliMini/pull/88\n* fix(tv): sync CLUT loads and restore GE state after TV-out surface blit by @xeonliu in https://github.com/wilimini/WiliMini/pull/89\n* perf(me): stream HW-MC Inter MBs via uncached 32-bit writes by @xeonliu in https://github.com/wilimini/WiliMini/pull/83\n* Use dynamic extended heap, relax Slim profile gate, and log startup diagnostics by @xeonliu in https://github.com/wilimini/WiliMini/pull/90\n* Add safe 5-tier CPU clock setting with resident ME clock-RPC and hard-reset recovery by @xeonliu in https://github.com/wilimini/WiliMini/pull/91\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.4...v4.5\n\n## What's Changed\n* feat(ui): Apple Music widescreen layout, SDF solid glyphs, and spring motion by @xeonliu in https://github.com/wilimini/WiliMini/pull/88\n* fix(tv): sync CLUT loads and restore GE state after TV-out surface blit by @xeonliu in https://github.com/wilimini/WiliMini/pull/89\n* perf(me): stream HW-MC Inter MBs via uncached 32-bit writes by @xeonliu in https://github.com/wilimini/WiliMini/pull/83\n* Use dynamic extended heap, relax Slim profile gate, and log startup diagnostics by @xeonliu in https://github.com/wilimini/WiliMini/pull/90\n* Add safe 5-tier CPU clock setting with resident ME clock-RPC and hard-reset recovery by @xeonliu in https://github.com/wilimini/WiliMini/pull/91\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.4...v4.5"
+    },
+    {
       "tag": "v4.4",
       "url": "https://github.com/wilimini/WiliMini/releases/download/v4.4/WiliMini-v4.4.zip",
       "published_at": "2026-12-25",

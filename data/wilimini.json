@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v4.6",
+      "url": "https://github.com/wilimini/WiliMini/releases/download/v4.6/WiliMini-v4.6.zip",
+      "published_at": "2026-12-28",
+      "size": 14726153,
+      "sha256": "6f58f30f9a8fa828c4d96baae36378aea69e0906079c3dd3d3d403c495710c24",
+      "eboot_md5": "469e90d0f02fbc9558f5d1deb87bfbfe",
+      "changelog": "## What's Changed\n* feat(tv): add TV screen size calibration and unified overscan scaling by @xeonliu in https://github.com/wilimini/WiliMini/pull/85\n\n\n**Full Changelog**: https://github.com/wilimini/WiliMini/compare/v4.5...v4.6"
+    },
+    {
       "tag": "v4.5",
       "url": "https://github.com/wilimini/WiliMini/releases/download/v4.5/WiliMini-v4.5.zip",
       "published_at": "2026-12-27",

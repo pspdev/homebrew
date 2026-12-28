@@ -8,6 +8,42 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.12.3",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.12.3/pspdb-2.12.3.zip",
+      "published_at": "2026-12-28",
+      "size": 439684,
+      "sha256": "19129f59d2e6f2b6ee3bf3b7669ae33a8cf283c7ea75bd70bbfd07816a4563bb",
+      "eboot_md5": "24514f783cb5496668c7eed71f48544c",
+      "changelog": "The rest of the fixes from the review. Update both the plugin and `pc/`.\n\n- **Switching the PSP off no longer takes a changed `PLUGINS.TXT` back.** After `pspdb plugins` changed the list, a PSP switched off (or put to sleep) in the first ~20 seconds of a working XMB had its old list put back at the next start. The power switch now starts the check over at the next boot, as long as the XMB was drawing just then. A black or frozen screen that is switched off by hand still takes the old list back.\n- **`pspdb profile`**: when the PC tool was killed during a measurement, up to 1 MB of kernel memory stayed taken until the next `profile`. The plugin now frees it by itself two minutes later.\n- **A new file gets its name only when it is whole**, like a file that replaces another since 2.12.2: a transfer that breaks leaves nothing under the name.\n- A folder that fails to read half-way (a bad card) is reported at once, with the error code and the link kept; over USB it used to look like a 40 second timeout.\n- The XMB's USB Connection in the middle of a transfer left a half-written `NAME.pspdb-new` on the card; it is removed with the next command over the same link.\n\nChecked on a PSP-3000 with 6.61 ARK over Wi-Fi: new files and replacing, transfers cut off half-way, copy, rename over a file, listing folders, a profile left behind (memory back after ~2 minutes) and a normal one after it, and a changed plugin list being accepted by a working XMB. **Not checked on the PSP:** the power switch itself (it needs a hand on the PSP; it is covered by the host tests, which now also run in CI), a failing card, the USB Connection in the middle of a transfer.\n"
+    },
+    {
+      "tag": "v2.12.2",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.12.2/pspdb-2.12.2.zip",
+      "published_at": "2026-12-28",
+      "size": 436844,
+      "sha256": "87a0ddf4575be46164367bd072ea38a505b53cb131a8d41bde4e5bf5d62f0c1c",
+      "eboot_md5": "5c12bfe0eb2fcebc49c0d5839376cf2d",
+      "changelog": "Fixes found in a review of the whole code. Update both the plugin and `pc/`.\n\n- **A file is replaced only when the new one is whole.** Sending a file over one that is already on the PSP (`put`, `copy`, `settings on|off`, `cheat --db`, and the same from older tools and the Android app) no longer empties the old file first. A transfer that breaks leaves the old file as it was, and no half-written file where there was none. Replacing a file needs free space for both copies.\n- **`put` of a big file over Wi-Fi** no longer fails after 40 seconds.\n- **`watchdog=1` stays out of programs that write the PSP's flash** (the system update, ARK's loader and cIPL installers, ChronoSwitch, Infinity, recovery and Despertar tools) and of programs in the `exclude` list; a watchdog left armed by the XMB is taken back there.\n- `pspdb.log` past 32 KB is kept as `pspdb.old.log`; `pspdb.ini` is read up to 8 KB (was 4 KB).\n- A folder that fails to read half-way no longer looks like a shorter folder; `get` of a file of 2 GB or more is refused.\n- PC tool: `exit`, `home` and `trace start` report failure with an error code; `wait` finds a PSP whose address changed; `rm` takes `[` in names literally; state files are written whole; `saves` finds a save typed in another letter case on Linux and macOS; the keys of `view` work in any keyboard layout.\n- Smaller fixes are in the CHANGELOG.\n\nChecked on a PSP-3000 with 6.61 ARK: replacing a file over USB and Wi-Fi, transfers cut off half-way, copy, rename over a file, a 6 MB upload over Wi-Fi, the log rotation, and the watchdog in an excluded program (7 minutes, the PSP stayed on). Not checked on the PSP: a real firmware installer, `get` of a 2 GB file, a failing card, the setup program's message.\n\nOne thing from the review is not in this release: a PSP switched off by hand in the first ~20 seconds after `pspdb plugins` changed the list still takes the old list back at the next start.\n"
+    },
+    {
+      "tag": "v2.12.1",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.12.1/pspdb-2.12.1.zip",
+      "published_at": "2026-12-27",
+      "size": 429969,
+      "sha256": "72cfdbe2766a53ab46294a151bc0c383f6b430f00c768d71496c27cb02c7f131",
+      "eboot_md5": "e4e06776f1962e30c9f4682505dcfcfd",
+      "changelog": "Fix: `pspdb view` turned short presses into long ones when the picture is slow.\n\n- The release of a button was sent only after the frame being transferred. In a busy game at full size a frame takes about 0.7 s, so every tap became a long press. Shattered Pixel Dungeon drops a click held for 0.5 s or longer, so it looked as if the buttons did not work at all. The release now goes before the next frame.\n- A tap shorter than a frame is no longer lost.\n- Holding a button works as before.\n\nChecked on a PSP-3000 with 6.61 ARK over USB: Shattered Pixel Dungeon, Patapon 2 and the XMB. Not checked with `view` over Wi-Fi.\n\nUpdate: take `pc/` from this release. The plugin itself only has a new version number, so replacing it on the PSP is optional.\n"
+    },
+    {
+      "tag": "v2.12.0",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.12.0/pspdb-2.12.0.zip",
+      "published_at": "2026-12-27",
+      "size": 429295,
+      "sha256": "7e9760e7b96f68e3ba91bfb4cc0535d169adc0cd1428f04888fc7c3830ad566a",
+      "eboot_md5": "06ae31c7e0a9d31f081fb84683de101f",
+      "changelog": "For a PSP left unattended, and a fix in how PSPLink is restarted.\n\n- `watchdog=1` in `pspdb.ini`: a hung PSP turns itself off and back on within 10 minutes (the hardware watchdog and the clock alarm). This includes a program that takes the whole CPU for two minutes. A program that itself spins that long without waiting is switched off too, and unsaved data is lost.\n- `stay_awake=1`: no automatic sleep, so the PSP stays on the network.\n- Both are off by default. Tried on a PSP-3000 with 6.61 ARK, in the XMB; not yet inside a game.\n- PSPLink: with a psplinkusb build of 26 December 2026 or later on both sides, `usbhostfs_pc` can be restarted without replugging the cable.\n\nUpdate: copy `SEPLUGINS/pspdb/` over the old one (keep your own `pspdb.ini`), take `pc/` from the same release, reboot the PSP.\n"
+    },
+    {
       "tag": "v2.11.1",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.11.1/pspdb-2.11.1.zip",
       "published_at": "2026-12-25",

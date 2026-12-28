@@ -8,12 +8,12 @@
   "category": "game",
   "releases": [
     {
-      "tag": "a2b4846",
-      "url": "https://www.doomed.k0.tel/zip/DooMEd-a2b4846.zip",
+      "tag": "8972edb",
+      "url": "https://www.doomed.k0.tel/zip/DooMEd-8972edb.zip",
       "published_at": "2026-12-27",
-      "size": 36081162,
-      "sha256": "55904c243faaff68b6552198150e88dc8f167430c7ff5bc0b6b0f63a477b0879",
-      "eboot_md5": "ead91445127b925578606c1f8d2375df"
+      "size": 36490787,
+      "sha256": "a2b8b1eb3c38d6283c50a0ab2ee889716f2ef13d025c39c6f24939d89095a550",
+      "eboot_md5": "80eb5addb295fcf8cc7b16f97b780a44"
     }
   ],
   "tags": [

@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.16.0",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.16.0/pspdb-2.16.0.zip",
+      "published_at": "2026-12-29",
+      "size": 459385,
+      "sha256": "648bd98d7cded9fd8072276e1bdf5cc3901766f61c4a2704018dd4e8015daeea",
+      "eboot_md5": "f7c3d8fe58f98ef11bed20feabb2fddd",
+      "changelog": "## Faster Wi-Fi file transfer\n\n`get` and `put` over Wi-Fi are substantially faster. The protocol on the wire is unchanged and the USB path is untouched.\n\n- A `get` chunk now leaves in a single `tx_send` \u2014 its 4-byte length and the data together \u2014 instead of two. With `TCP_NODELAY` set that was two packets per block; now it is one burst.\n- In the XMB the `sceNetInit` pool default rises 64 \u2192 128 KB (it falls back to 64 KB if the larger pool will not allocate, so Wi-Fi still comes up), and the TCP socket buffers rise 8 \u2192 16 KB, so more than the Wi-Fi bandwidth-delay product is in flight and a transfer does not stall on ACKs. A game keeps its 48 KB pool and 8 KB buffers unchanged.\n- `pspdb info` and `pspdb.log` now report the net pool size, its high-water mark and the free space (`net_pool` / `net_pool_max` / `net_pool_free`).\n\nMeasured on a PSP-3000, 4 MiB file (KB/s):\n\n| | get | put |\n|---|---|---|\n| XMB | 279 \u2192 **476** (+71%) | 474 \u2192 **542** (+14%) |\n| in-game (Patapon 2) | 272 \u2192 **451** (+66%) | 416 \u2192 **520** (+25%) |\n"
+    },
+    {
       "tag": "v2.15.0",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.15.0/pspdb-2.15.0.zip",
       "published_at": "2026-12-28",

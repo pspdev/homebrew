@@ -15,5 +15,11 @@ resources/icons/laser_kombat_revised.png
 data/nazi_zombies_portable_reboot.json
 resources/icons/nazi_zombies_portable_reboot.png
 
+# Homebrew from archive.org that we do not want here
+data/pkgi_enhanced.json
+resources/icons/pkgi_enhanced.png
+data/pspstore.json
+resources/icons/pspstore.png
+
 # Generic
 .DS_Store

@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.16.1",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.16.1/pspdb-2.16.1.zip",
+      "published_at": "2026-12-30",
+      "size": 460069,
+      "sha256": "dcc79e1c07aff9bd5b146b3bf390795af421afba96cff347412b00edece712cb",
+      "eboot_md5": "ab6622a1a8379492ce4d2da974f296da",
+      "changelog": "USB robustness, from a study of Sony's reverse-engineered bus driver (uofw `usbbus`). The protocol on the wire is unchanged and Wi-Fi is untouched. Copy `SEPLUGINS/pspdb/` over the old one (keep your own `pspdb.ini`) and reboot; take `pc/` from this release.\n\n- A USB transfer interrupted mid-packet no longer risks a rare full console freeze. `sceUsbbdReqCancelAll` can report the driver is still finishing a packet and leave the request in its queue; the plugin now waits for the driver to let go before reusing the request, instead of re-arming it into a self-referencing loop walked with interrupts disabled.\n- The bus driver now appends the terminating zero-length packet itself (the request's `unkc` flag) when a transfer is an exact multiple of the packet size, so the plugin no longer splits off the last byte by hand.\n- Measured on a PSP-3000, 16 MB over USB: unchanged from 2.16.0 (pure-USB read ~16 MB/s, `get` ~7.9, `put` ~5.9). The ceiling for file transfer is the Memory Stick, not the USB link \u2014 this is a reliability release, not a speed change.\n"
+    },
+    {
       "tag": "v2.16.0",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.16.0/pspdb-2.16.0.zip",
       "published_at": "2026-12-29",

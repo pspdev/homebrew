@@ -8,6 +8,15 @@
   "category": "application",
   "releases": [
     {
+      "tag": "v2.18.0",
+      "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.18.0/pspdb-2.18.0.zip",
+      "published_at": "2027-01-02",
+      "size": 437034,
+      "sha256": "8d01cdcce497f7651c2485a5ebfbd2e847336ae3426f16e202f20e2d5830ea8d",
+      "eboot_md5": "3e5f0088a789ee104fca00398eb46040",
+      "changelog": "Brightness control and a real screen-off. New `pspdb bright` and `pspdb panel`. Update BOTH the plugin and `pc/` \u2014 copy `SEPLUGINS/pspdb/` over the old one (keep your own `pspdb.ini`) and reboot, and take `pc/` from this release. An older plugin or tool simply reports the two new commands as unavailable.\n\n- `pspdb bright LEVEL` sets the LCD brightness over the link \u2014 no more reaching for the physical button. A level `0`..`3` matches the PSP's own brightness button (mapped to `{24, 40, 72, 100}`, exactly as the `impose` module does; level 3 is normally only reachable on AC power), or `NN%` (e.g. `50%`) sets a raw 0..100 value for fine control.\n- `brightness=` in `pspdb.ini` applies a brightness once when the plugin starts (a level `0`..`3`, or `NN%`); empty or `-1` leaves it as the system sets it. A physical button press or `pspdb bright` overrides it.\n- `pspdb panel off` powers the LCD panel itself off \u2014 the matrix, not just the backlight that `pspdb screen off` drops \u2014 so a still image cannot burn in. The system keeps running and answering over Wi-Fi/USB; `pspdb panel on` brings it back. How: `sceDisplayDisable()` clears the display-enable flag and the driver drops the panel's power line (GPIO), and the backlight is taken to 0 for a fully dark, power-saving state.\n- Both use the display driver's old NIDs (ARK maps them to 6.60), the same path as `pspdb screen`.\n\nVerified on a PSP-3000 (6.60 ARK): the four brightness levels and `50%` apply over the link, and with the panel off the PSP keeps answering over Wi-Fi.\n"
+    },
+    {
       "tag": "v2.17.0",
       "url": "https://github.com/Solomag/psp-debug-bridge/releases/download/v2.17.0/pspdb-2.17.0.zip",
       "published_at": "2026-12-31",
